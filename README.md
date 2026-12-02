@@ -1,20 +1,35 @@
-### Systems Engineering Student @ Universidad de los Andes
+### Systems and Computing Engineering Student @ Universidad de los Andes
 
-Interested in Computer Science, Software Engineering, and understanding the fundamentals behind technology.
+Interested in Computer Science, Software Engineering, and understanding how complex systems are designed, built, and scaled.
 
 My main interests include:
 
 - Computer Science
-- Software Engineering
+- Software Engineering & Architecture
 - Algorithms & Data Structures
+- Cloud Computing & Distributed Systems
 - Artificial Intelligence
 
 ---
 
 ### Languages & Technologies
 
+**Programming Languages**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,c" />
+</p>
+
+**Frameworks & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nestjs,angular,postgres" />
+</p>
+
+**Cloud & Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vercel" />
 </p>
 
 ---
@@ -24,4 +39,10 @@ My main interests include:
 <p align="center">
   <img height="160" src="https://github-stats-extended-three-ruby.vercel.app/api?username=llizarazon&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" />
   <img height="160" src="https://github-stats-extended-three-ruby.vercel.app/api/top-langs/?username=llizarazon&layout=compact&hide_border=true&theme=github_dark" />
+</p>
+
+---
+
+<p align="center">
+  <i>Always learning. Always building.</i>
 </p>
