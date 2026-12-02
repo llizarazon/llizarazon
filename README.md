@@ -21,13 +21,7 @@ My main interests include:
 
 ### GitHub Stats
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=llizarazon&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=llizarazon&layout=compact&hide_border=true&theme=transparent" />
-</p>
-
----
-
 <p align="center">
-  <i>Always learning. Always building.</i>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=llizarazon&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=llizarazon&layout=compact&hide_border=true&theme=github_dark" />
 </p>
