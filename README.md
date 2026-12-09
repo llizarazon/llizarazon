@@ -34,9 +34,11 @@ My main interests include:
 
 ---
 
-## Proyectos
+### Projects
 
-**[Cuadra](https://cuadra-andes.vercel.app)**: arma tu horario de la Universidad de los Andes. Busca tus materias en la oferta oficial, elige lo que te importa (entrar tarde, almorzar, días con clase) y obtén las mejores combinaciones sin cruces.
+**[Cuadra](https://www.cuadrahorario.com)**: a class schedule builder for Universidad de los Andes students. Search courses in the official offer, set what matters to you (start late, lunch break, fewer days on campus) and get the best conflict-free combinations.
+
+<sub>Next.js · TypeScript · Web Workers</sub>
 
 ---
 
