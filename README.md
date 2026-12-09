@@ -38,7 +38,7 @@ My main interests include:
 
 <p align="center">
   <img height="160" src="https://github-stats-extended-three-ruby.vercel.app/api?username=llizarazon&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&show=contributions&hide=commits" />
-  <img height="160" src="https://github-stats-extended-three-ruby.vercel.app/api/top-langs/?username=llizarazon&layout=compact&hide_border=true&theme=github_dark" />
+  <img height="160" src="https://github-stats-extended-three-ruby.vercel.app/api/top-langs/?username=llizarazon&layout=compact&hide_border=true&theme=github_dark&hide=html" />
 </p>
 
 ---
