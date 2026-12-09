@@ -38,6 +38,8 @@ My main interests include:
 
 **[Cuadra](https://cuadra-andes.vercel.app)**: arma tu horario de la Universidad de los Andes. Busca tus materias en la oferta oficial, elige lo que te importa (entrar tarde, almorzar, días con clase) y obtén las mejores combinaciones sin cruces.
 
+---
+
 ### GitHub Stats
 
 <p align="center">
