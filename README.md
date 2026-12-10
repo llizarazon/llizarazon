@@ -52,5 +52,5 @@ My main interests include:
 ---
 
 <p align="center">
-  <i>Always learning. Always building.</i>
+  <p align="center"><i>"I don't care, I literally don't care."</i> — Hikaru Nakamura</p>
 </p>
